@@ -132,8 +132,8 @@
 <dd>Jira shows a board to an app only when the app can see the board's filter. Open <strong>Filters &rarr; the board's filter &rarr; Details &rarr; Edit permissions</strong>, share the filter with the project or with everyone logged in, then press <em>Rebuild every tracked board</em>.</dd>
 <dt id="fields-empty">The fields are empty on the issue view</dt>
 <dd>If the project is turned off, the app writes nothing to it. If it is on and the fields have values as columns in the issue search, they are not on the issue layout yet: see <a href="fields.html#issue-view">the fields on the issue view</a>.</dd>
-<dt id="setting-up">"Sprint Ledger is still setting up on this site"</dt>
-<dd>In the first minutes after an install, Jira has not created the app's fields yet. Until it has, searches with Sprint Ledger's functions give this answer, and the first reconstruction waits for the fields, which the admin page shows as <em>Waiting &hellip; for Jira to create the app's fields</em>. Both carry on by themselves once the fields are there. If the message is still shown an hour after the install, write to <a href="support.html">support</a>.</dd>
+<dt id="setting-up">Searches find nothing in the first minutes after an install</dt>
+<dd>Jira creates the app's fields in the first minutes after an install. Until it has, searches with Sprint Ledger's functions find no work items, and the first reconstruction waits for the fields, which the admin page shows as <em>Waiting &hellip; for Jira to create the app's fields</em>. Both carry on by themselves once the fields are there. If the reconstruction has not finished an hour after the install, write to <a href="support.html">support</a>.</dd>
 <dt id="stuck">The reconstruction does not move</dt>
 <dd>A run pauses when the hourly API budget runs low and resumes within the hour, so a progress bar that stands still for a while is normal on a large site. If it has not moved for more than an hour, write to <a href="support.html">support</a> with the time; a stalled run can be resumed without repeating the work done.</dd>
 <dt id="failed">The last reconstruction failed</dt>
