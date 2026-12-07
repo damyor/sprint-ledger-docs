@@ -31,6 +31,14 @@
 
 <p>Updates install on every site by themselves, except 3.0.0, which a Jira administrator approves once. The version a site runs is shown at the top of the <a href="admin.html#admin-page">admin page</a>.</p>
 
+<h2 id="v3.6.0">3.6.0 &middot; 7 December 2026</h2>
+<ul>
+<li>Fixed: on a site where Sprint Ledger has just been installed, Jira can take a few minutes to create
+the app's fields. The first reconstruction now waits for them, for up to half an hour, instead of stopping
+after three tries, and the admin page says what it is waiting for. A search in those minutes says that the
+app is still setting up instead of asking you to try again in a minute.</li>
+</ul>
+
 <h2 id="v3.5.0">3.5.0 &middot; 7 November 2026</h2>
 <ul>
 <li>Fixed: when a sprint is completed with many issues moving at once, Atlassian's storage could turn
